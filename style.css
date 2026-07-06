@@ -1,0 +1,81 @@
+/* Box sizing rules for predictable sizing calculations */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* Remove default margins so background colors/layouts flow properly */
+body, h1, h2, h3, h4, p, figure, blockquote, dl, dd {
+  margin: 0;
+}
+
+html{
+    font-size: 62.5%;
+    height: 100%
+}
+
+/* Set core body defaults for seamless text rendering */
+body {
+  min-height: 100vh;
+  text-rendering: optimizeLegibility;
+  line-height: 1.5;
+  display: grid;
+  place-items: center;
+}
+
+/* Make images easier to work with inside grid and flex layouts */
+img, picture {
+  max-width: 100%;
+  display: block;
+}
+
+/* Inherit fonts for form inputs instead of browser-specific defaults */
+input, button, textarea, select {
+  font: inherit;
+}
+
+main{
+    display: grid;
+    justify-content: center;
+}
+.envelope{
+    font-size: 20rem;
+    animation: float 3s ease-in-out infinite;
+}
+
+.letter{
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 40rem;
+    height: 35rem;
+    background-color: #F6C0D7;
+    border-radius: 2.5rem;
+    padding: 2rem 4rem 2rem 2rem;
+}
+
+.head{
+    align-self: start;
+    margin-bottom: 1rem;
+}
+
+.cta{
+    font-size: 2rem;
+    justify-self: center;
+    margin-top: 1rem;
+}
+
+@keyframes float {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.8;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
