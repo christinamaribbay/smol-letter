@@ -16,10 +16,9 @@ html{
 /* Set core body defaults for seamless text rendering */
 body {
   min-height: 100vh;
+  min-width: 100vw;
   text-rendering: optimizeLegibility;
   line-height: 1.5;
-  display: grid;
-  place-items: center;
 }
 
 /* Make images easier to work with inside grid and flex layouts */
@@ -48,14 +47,18 @@ main{
     align-items: center;
     justify-content: center;
     width: 50rem;
-    height: 100%;
+    max-width: 90vw;
+    min-height: 100%;
     background-color: #F6C0D7;
     border-radius: 2.5rem;
     padding: 2rem 4rem 2rem 2rem;
+    box-sizing: border-box;
 }
  
 p{
     font-size: 1.6rem;
+    width: 100%;
+    overflow-wrap: break-word;
 }
 .head{
     align-self: start;
