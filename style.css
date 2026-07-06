@@ -47,13 +47,16 @@ main{
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    width: 40rem;
-    height: 35rem;
+    width: 50rem;
+    height: 100%;
     background-color: #F6C0D7;
     border-radius: 2.5rem;
     padding: 2rem 4rem 2rem 2rem;
 }
-
+ 
+p{
+    font-size: 1.6rem;
+}
 .head{
     align-self: start;
     margin-bottom: 1rem;
@@ -78,4 +81,8 @@ main{
     transform: scale(1);
     opacity: 1;
   }
+}
+
+@media (max-width: 50rem){
+    font-size
 }
